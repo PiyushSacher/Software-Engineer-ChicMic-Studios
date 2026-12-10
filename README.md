@@ -9,8 +9,8 @@ systems.
 Node.js · Express.js · JavaScript · TypeScript · REST APIs · Knack DB · Salesforce · React · WebSockets · MongoDB ·
 PostgreSQL · Redis · Docker · Git
 
-EXPERIENCE AT A GLANCE
-PERIOD FOCUS WORK HIGHLIGHTS
+# EXPERIENCE AT A GLANCE
+
 6 months
 Internship
 Backend foundations & project
@@ -25,3 +25,5 @@ Product development &
 production support
 Admin-panel APIs, real-time chat, in-app purchase-related work,
 production bug fixes, and continued integration/debugging work.
+
+
